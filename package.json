@@ -1,0 +1,11 @@
+{
+  "name": "teste-prompt",
+  "private": true,
+  "description": "Templates Handlebars da Mia (Banco Nova Era)",
+  "scripts": {
+    "render": "node scripts/render.js"
+  },
+  "dependencies": {
+    "handlebars": "^4.7.10"
+  }
+}
